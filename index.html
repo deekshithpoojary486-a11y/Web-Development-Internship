@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cognifyz Internship</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+nav{
+    background:#141e30;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:17px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00bfff;
+}
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:40px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.8;
+}
+
+.hero-btns{
+    margin-top:40px;
+}
+
+.hero-btns button{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    margin:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.apply-btn{
+    background:#00bfff;
+    color:white;
+}
+
+.learn-btn{
+    background:white;
+    color:#141e30;
+}
+
+.hero-btns button:hover{
+    transform:translateY(-5px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+    color:#141e30;
+}
+
+.overview{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    font-size:20px;
+    line-height:1.8;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:40px 30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:55px;
+    color:#00bfff;
+    margin-bottom:20px;
+}
+
+.card h3{
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.skills{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.skills ul{
+    padding-left:20px;
+}
+
+.skills li{
+    margin-bottom:18px;
+    font-size:20px;
+}
+
+.cta{
+    background:linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+.cta h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.cta button{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#00bfff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cta button:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer p{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .section-title{
+        font-size:32px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+    Cognifyz
+</div>
+
+<ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#highlights">Highlights</a></li>
+    <li><a href="#skills">Skills</a></li>
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<div class="hero-content">
+
+<h1>
+Web Developer Internship Opportunities at Cognifyz Technologies
+</h1>
+
+<p>
+Build your future with real-world projects,
+industry mentorship, and practical web development
+experience through our exciting internship program.
+</p>
+
+<div class="hero-btns">
+
+<button class="apply-btn"
+onclick="openApplicationPage()">
+Apply Now
+</button>
+
+<button class="learn-btn">
+Learn More
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<section id="overview">
+
+<h2 class="section-title">
+Internship Overview
+</h2>
+
+<div class="overview">
+
+<p>
+The Cognifyz Technologies Internship Program is
+designed for students and beginners who want to
+develop practical frontend development skills.
+The internship duration is 4 weeks and includes
+hands-on projects using HTML, CSS, JavaScript,
+responsive design, and frontend frameworks.
+</p>
+
+</div>
+
+</section>
+
+<section id="highlights">
+
+<h2 class="section-title">
+Internship Highlights
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fas fa-laptop-code"></i>
+
+<h3>Real Projects</h3>
+
+<p>
+Work on industry-level web development projects.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-user-graduate"></i>
+
+<h3>Mentorship</h3>
+
+<p>
+Get guidance from experienced mentors and developers.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-rocket"></i>
+
+<h3>Skill Growth</h3>
+
+<p>
+Improve HTML, CSS, JavaScript and UI skills.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">
+Desired Skills & Technologies
+</h2>
+
+<div class="skills">
+
+<ul>
+
+<li>Basic knowledge of HTML and CSS</li>
+
+<li>Understanding of JavaScript fundamentals</li>
+
+<li>Responsive Web Design knowledge</li>
+
+<li>Frontend Development interest</li>
+
+<li>Willingness to learn new technologies</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<div class="cta">
+
+<h2>
+Start Your Web Development Journey Today!
+</h2>
+
+<p>
+Apply now and gain practical development experience.
+</p>
+
+<button onclick="openApplicationPage()">
+Apply Now
+</button>
+
+</div>
+
+<footer>
+
+<p>📧 contact@cognifyz.com</p>
+
+<p>📞 +91 9876543210</p>
+
+<p>🌐 Cognifyz Technologies</p>
+
+</footer>
+
+<script>
+
+function openApplicationPage(){
+
+    window.location.href = "application_form.html";
+
+}
+
+</script>
+
+</body>
+</html>

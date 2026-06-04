@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 1 Task 2 - JavaScript</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#1e3c72,#2a5298);
+        }
+
+        .container{
+            width:400px;
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+            text-align:center;
+        }
+
+        h1{
+            color:#1e3c72;
+            margin-bottom:25px;
+        }
+
+        .section{
+            background:#f5f7ff;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:15px;
+            transition:0.3s;
+        }
+
+        .section:hover{
+            transform:scale(1.03);
+        }
+
+        h3{
+            margin-bottom:15px;
+            color:#333;
+        }
+
+        button{
+            padding:12px 20px;
+            border:none;
+            border-radius:8px;
+            background:#1e88e5;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#1565c0;
+            transform:translateY(-2px);
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        #result{
+            margin-top:15px;
+            font-size:20px;
+            font-weight:bold;
+            color:green;
+        }
+
+        .emoji{
+            font-size:25px;
+            margin-bottom:10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Level 1 Task 2</h1>
+
+        <!-- Button Color Change -->
+        <div class="section">
+
+            <div class="emoji">🎨</div>
+
+            <h3>Button Color Change</h3>
+
+            <button id="colorBtn">Click Me</button>
+
+        </div>
+
+
+        <!-- Greeting Alert -->
+        <div class="section">
+
+            <div class="emoji">👋</div>
+
+            <h3>Greeting Alert</h3>
+
+            <button onclick="showGreeting()">
+                Show Greeting
+            </button>
+
+        </div>
+
+
+        <!-- Calculator -->
+        <div class="section">
+
+            <div class="emoji">🧮</div>
+
+            <h3>Simple Calculator</h3>
+
+            <input type="number" id="num1"
+                   placeholder="Enter first number">
+
+            <input type="number" id="num2"
+                   placeholder="Enter second number">
+
+            <button onclick="addNumbers()">
+                Add Numbers
+            </button>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        // Button Color Change
+
+        const button =
+            document.getElementById("colorBtn");
+
+        button.addEventListener("click", function(){
+
+            if(button.style.backgroundColor === "green"){
+                button.style.backgroundColor = "#1e88e5";
+            }
+            else{
+                button.style.backgroundColor = "green";
+            }
+
+        });
+
+
+        // Greeting Alert
+
+        function showGreeting(){
+
+            let hour = new Date().getHours();
+
+            let greeting;
+
+            if(hour < 12){
+                greeting = "Good Morning ☀️";
+            }
+            else if(hour < 18){
+                greeting = "Good Afternoon 🌤️";
+            }
+            else{
+                greeting = "Good Evening 🌙";
+            }
+
+            alert(greeting);
+        }
+
+
+        // Calculator
+
+        function addNumbers(){
+
+            let number1 =
+                parseFloat(document.getElementById("num1").value);
+
+            let number2 =
+                parseFloat(document.getElementById("num2").value);
+
+            let sum = number1 + number2;
+
+            document.getElementById("result").innerHTML =
+                "Result: " + sum;
+        }
+
+    </script>
+
+</body>
+</html>
